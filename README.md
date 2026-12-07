@@ -12,7 +12,7 @@ My daily workflow is powered by **OpenCode**.
 </pre>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=medellin17" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=medellin17&v=2" alt="GitHub Streak" />
 </p>
 
 <p align="center">
